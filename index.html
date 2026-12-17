@@ -304,8 +304,8 @@ mark{background:none;color:inherit;font-weight:600}
 
 <style>
 .direct{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 14px}
-.direct a{display:flex;flex-direction:column;gap:2px;background:var(--soft);border-radius:14px;padding:12px 14px;text-decoration:none;min-height:44px}
-.direct a:hover{box-shadow:0 0 0 2px var(--ac)}
+.direct a,.direct .ph{display:flex;border:0;text-align:left;cursor:pointer;font:inherit;color:inherit;flex-direction:column;gap:2px;background:var(--soft);border-radius:14px;padding:12px 14px;text-decoration:none;min-height:44px}
+.direct a:hover,.direct .ph:hover{box-shadow:0 0 0 2px var(--ac)}
 .direct span{font-size:13px;color:var(--mute)}
 .direct b{font-size:15.5px;font-weight:600;overflow-wrap:anywhere}
 @media(max-width:520px){.direct{grid-template-columns:minmax(0,1fr)}}
@@ -318,7 +318,7 @@ textarea{min-height:110px;resize:vertical}
 <button class="x" type="button" data-close aria-label="Close">×</button>
 <h2 id="h-contact">Write to <em class="s">Rishab.</em></h2>
 <p class="lead">Hiring for a TPM role, or want to compare notes on programs and AI? Reach me directly or leave a note below.</p>
-<div class="direct"><a href="mailto:radesh.rishabr@gmail.com"><span>Email</span><b>radesh.rishabr@gmail.com</b></a><a href="tel:+18573086714"><span>Phone</span><b>(857) 308-6714</b></a></div>
+<div class="direct"><a href="mailto:radesh.rishabr@gmail.com"><span>Email</span><b>radesh.rishabr@gmail.com</b></a><button type="button" id="showPh" class="ph"><span>Phone</span><b>Show phone</b></button></div>
 <form id="cform">
 <label for="cn">Your name</label><input id="cn" name="cn" autocomplete="name" required>
 <label for="ce">Your email</label><input id="ce" name="ce" type="email" autocomplete="email" required>
@@ -506,6 +506,9 @@ $("cform").addEventListener("submit",e=>{
   const n=$("cn").value.trim(),m=$("cm").value.trim(),em=$("ce").value.trim();
   location.href=`mailto:radesh.rishabr@gmail.com?subject=${encodeURIComponent("Hello from your portfolio, from "+n)}&body=${encodeURIComponent(m+"\n\n"+n+" ("+em+")")}`;
 });
+
+/* ---------- phone shown only on request (keeps it away from scrapers) ---------- */
+$("showPh").addEventListener("click",()=>{const n=["857","308","6714"],a=document.createElement("a");a.href="tel:+1"+n.join("");a.innerHTML=`<span>Phone</span><b>(${n[0]}) ${n[1]}-${n[2]}</b>`;$("showPh").replaceWith(a)});
 
 /* ---------- eyes and blob follow the cursor ---------- */
 const eyes=$("eyes"),bw=$("bw"),ptr={x:0,y:0};
