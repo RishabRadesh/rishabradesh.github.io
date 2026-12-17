@@ -399,9 +399,10 @@ function pickVoice(){
   voice=pref.map(p=>vs.find(v=>v.name.includes(p))).find(Boolean)||vs.find(v=>/en-US/i.test(v.lang))||vs[0]||null;
 }
 if(synth){pickVoice();synth.onvoiceschanged=pickVoice}
+function hv(t){let h=5381;for(let i=0;i<t.length;i++)h=(h*33^t.charCodeAt(i))>>>0;return h.toString(36)}
 function clip(key){
   if(key in clips)return clips[key];
-  return clips[key]=fetch(`milo/${key}.json`).then(r=>r.ok?r.json():null).then(j=>j&&j.text===S[key].say?j:null).catch(()=>null);
+  const h=hv(S[key].say);return clips[key]=fetch(`milo/${key}.json?v=${h}`,{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>j&&j.text===S[key].say?(j.audio+=`?v=${h}`,j):null).catch(()=>null);
 }
 Object.keys(S).forEach(clip);
 clip("hello").then(j=>{if(j)$("credit").hidden=false});
