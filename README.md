@@ -2,13 +2,13 @@
 
 Live at **https://rishabradesh.github.io** (GitHub Pages, deploys automatically from `main` in 1 to 2 minutes).
 
-The site is one page with an animated assistant, **Milo**, who talks to visitors (voice: ElevenLabs **Matilda**). Visitors pick "Quick · 30s" or "Full story · 1 min", or open panels for About, Experience, Impact, Projects and Contact. A recruiter snapshot is one click from the home screen.
+The site is one page with an animated assistant, **Milo**, who talks to visitors (voice: ElevenLabs **Matilda**). Visitors pick "Elevator pitch · 30s" or "Full story · 1 min", or open panels for About, Experience, Impact, Projects and Contact. A recruiter snapshot is one click from the home screen.
 
 ## How to ask for changes
 
 Point Claude (or anyone) to this repo and say what to change, for example:
 
-- "Change Milo's quick version to mention X."
+- "Change Milo's elevator pitch to mention X."
 - "Add a project card for Y with this link."
 - "Update the FedEx card in Experience."
 - "Swap my resume for the attached PDF."
@@ -20,7 +20,8 @@ House rules for changes:
 3. Keep wording professional; bold key phrases only (no colored highlights or underlines).
 4. Keep the email visible; the phone stays behind the **Show phone** button.
 5. Resume links open in a new tab.
-6. After changing any line Milo says, regenerate the voice (see below).
+6. When listing past companies in intros, use the order **Amazon, Schneider Electric, Shadowfax** (timelines stay in date order).
+7. After changing any line Milo says, regenerate the voice (see below).
 
 ## What is where
 
