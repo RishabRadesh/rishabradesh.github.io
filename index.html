@@ -322,11 +322,11 @@ $("creds").innerHTML=certs.map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>
 
 const L=(src,alt)=>`<img src="${src}" alt="${alt} logo">`,T=(txt,c)=>`<span style="background:${c};width:100%;height:100%;display:flex;align-items:center;justify-content:center">${txt}</span>`;
 const cos=[
-["FedEx",T("FedEx","#4d148c"),"Program Manager","Sep 2025 – present","Partner with senior leadership, architecture and engineering to prioritize and govern a $120M+ modernization roadmap, lead operational readiness for critical transitions, and drive build-vs-buy decisions.",[["$120M+","roadmap"],["40+","initiatives"],["+25%","on-time delivery"],["0","outages in cutover"]]],
+["FedEx",L("img/fedex.webp","FedEx"),"Program Manager","Sep 2025 – present","Partner with senior leadership, architecture and engineering to prioritize and govern a $120M+ modernization roadmap, lead operational readiness for critical transitions, and drive build-vs-buy decisions.",[["$120M+","roadmap"],["40+","initiatives"],["+25%","on-time delivery"],["0","outages in cutover"]]],
 ["Schneider Electric",L("img/schneider.webp","Schneider Electric"),"Product Owner Intern","May 2024 – Jan 2025","Owned product launches end to end: a global forecasting product, a North America go-to-market rollout and an ROI case that cut operating costs.",[["1M+","SKUs, 4 regions"],["98%","adoption"],["$55K","annual savings"],["Selected","from 1,000+ interns"]]],
 ["Shadowfax",L("img/shadowfax.webp","Shadowfax"),"Associate Manager","Aug 2021 – Aug 2023","Shaped product strategy for logistics platforms in a fast-scaling last-mile delivery network.",[["+8%","revenue"],["+32%","efficiency"],["+97%","sorting productivity"],["2","company awards"]]],
 ["Amazon",L("img/amazon.webp","Amazon"),"Product Analyst","Feb 2020 – Aug 2021","Ran global onboarding programs and built analytics that protected marketplace trust across North America and Europe.",[["15K+","sellers analyzed"],["−10%","counterfeit escalations"],["−30%","training time"]]],
-["Northeastern University",T("NU","#c8102e"),"MS, Engineering Management","Graduate degree","Graduated with a 3.9 GPA and served as Vice President of the Aspiring Product Managers Club.",[["3.9","GPA"]]]
+["Northeastern University",L("img/northeastern.webp","Northeastern University"),"MS, Engineering Management","Graduate degree","Graduated with a 3.9 GPA and served as Vice President of the Aspiring Product Managers Club.",[["3.9","GPA"]]]
 ];
 $("cos").innerHTML=cos.map(([n,lg,r,y,p,ch])=>`<div class="co"><div class="logo">${lg}</div><div><div class="hd"><b>${n}</b><span>${y}</span></div><div class="role">${r}</div><p>${p}</p><div class="chips">${ch.map(([a,b])=>`<span><b>${a}</b> ${b}</span>`).join("")}</div></div></div>`).join("");
 
