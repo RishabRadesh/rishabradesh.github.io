@@ -1,739 +1,471 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <title>Rishab Radesh Portfolio</title>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    
-    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rishab Radesh portfolio</title>
+<meta name="claude:search" content="An interactive one-screen portfolio for a technical program manager. A glossy animated assistant with eyes greets visitors, asks whether they are a recruiter, hiring manager or engineer, speaks its lines aloud if voice is on, and opens tailored panels with experience, company logos, program highlights, projects and credentials. Similar to a conversational personal website or chatbot-style resume.">
+<meta name="description" content="Rishab Radesh, PMP: Program Manager with 7+ years leading cross-functional technology programs at FedEx, Schneider Electric, Shadowfax and Amazon. Open to Technical Program Manager roles.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f6f6f6;--ink:#151515;--mute:#666;--line:#e6e6e6;--card:#fff;--soft:#f4f4f4;--ac:#ec6a2c;--ok:#2fb36b}
+em.s{font-family:"Instrument Serif",Georgia,serif;color:var(--ac);font-weight:400;letter-spacing:0}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Geist,-apple-system,system-ui,Segoe UI,sans-serif;overflow:hidden;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
 
-    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
-    <link rel="stylesheet" href="css/animate.css">
-    
-    <link rel="stylesheet" href="css/owl.carousel.min.css">
-    <link rel="stylesheet" href="css/owl.theme.default.min.css">
-    <link rel="stylesheet" href="css/magnific-popup.css">
-
-    <link rel="stylesheet" href="css/aos.css">
-
-    <link rel="stylesheet" href="css/ionicons.min.css">
-    
-    <link rel="stylesheet" href="css/flaticon.css">
-    <link rel="stylesheet" href="css/icomoon.css">
-    <link rel="stylesheet" href="css/style.css">
-
-
+<section class="sr" aria-label="About Rishab Radesh">
+<h1>Rishab Radesh, PMP: Program Manager</h1>
+<p>Program Manager with 7+ years leading cross-functional technology programs across logistics, energy and e-commerce at FedEx, Schneider Electric, Shadowfax and Amazon. Partners with senior leadership and engineering teams to turn strategy into roadmaps and deliver measurable business value. Open to Technical Program Manager roles and relocation in the US.</p>
+<h2>Experience</h2>
+<ul>
+<li>Program Manager, FedEx, Sep 2025 to present: program governance across 40+ strategic initiatives behind a $120M+ modernization roadmap; on-time delivery up 25%; zero production outages during a critical transition; AI tools cutting resource planning effort 80%.</li>
+<li>Product Owner Intern, Schneider Electric, May 2024 to Jan 2025: global forecasting product for 1M+ SKUs across 4 regions; 98% migration adoption; $55K annual cost savings.</li>
+<li>Associate Manager, Shadowfax Technologies, Aug 2021 to Aug 2023: capacity planning platform driving 8% revenue growth; sorting application raising productivity 97%.</li>
+<li>Product Analyst, Amazon, Feb 2020 to Aug 2021: counterfeit escalations down 10% across NA and EU; training time down 30%.</li>
+</ul>
+<h2>Education and certifications</h2>
+<p>MS Engineering Management, Northeastern University (GPA 3.9). BE Mechanical Engineering, RNS Institute of Technology. PMP (2026). Microsoft AI Skills Fest 2026. FedEx Citizen Learner, TQ Artificial Intelligence. Pendo AI for Product Management, Product Analytics, Product Management Basics.</p>
+<p><a href="resume.pdf">Resume (PDF)</a> · <a href="https://www.linkedin.com/in/rishabradesh/">LinkedIn</a> · <a href="https://github.com/RishabRadesh">GitHub</a> · radesh.rishabr@gmail.com</p>
+</section>
 
 <style>
+.top{position:fixed;inset:0 0 auto 0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px max(18px,3vw);z-index:8;pointer-events:none}
+.top>*{pointer-events:auto}
+.me{display:flex;align-items:center;gap:12px;border:0;background:none;padding:0;cursor:pointer;text-align:left}
+.me img{flex:none;width:46px;height:46px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 3px #fff,0 4px 14px rgba(0,0,0,.12)}
+.me b{display:block;font-size:17px;font-weight:600;letter-spacing:-.01em;line-height:1.2}
+.me small{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--mute)}
+.me small i{flex:none;width:7px;height:7px;border-radius:50%;background:var(--ok)}
+.tools{display:flex;gap:8px;flex:none}
+.pill{height:44px;min-width:44px;padding:0 16px;border-radius:999px;border:0;background:var(--card);box-shadow:0 1px 8px rgba(0,0,0,.07);font-weight:600;font-size:14.5px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:7px;text-decoration:none}
+.pill.dark{background:var(--ink);color:#fff}
+.pill[aria-pressed=true]{box-shadow:0 0 0 2px var(--ac);color:var(--ac)}
+.pill.cta{background:var(--ac);color:#fff}
+@media(max-width:560px){#vlab{display:none}}
+@media(max-width:560px){.me .opt,.pill .opt{display:none}.pill{padding:0 13px}}
+</style>
+<header class="top">
+<button class="me" type="button" data-go="bio" aria-label="About Rishab"><img src="img/rishab.webp" alt="" width="46" height="46"><span><b>Rishab Radesh, PMP</b><small><i></i>Open to TPM roles<span class="opt">&nbsp;· 7+ yrs</span></small></span></button>
+<div class="tools">
+<button class="pill" id="voice" type="button" aria-pressed="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path id="wave" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" opacity=".25"/></svg><span id="vlab">Hear Milo</span></button>
+<a class="pill dark" href="resume.pdf">Resume</a>
+</div>
+</header>
 
-/*======================================
-//--//-->   ABOUT
-======================================*/
+<style>
+.stage{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:80px 18px 116px;gap:8px}
+.stage.compact{justify-content:flex-start;padding-top:74px}
+.glow{position:absolute;left:50%;top:40%;width:min(130vw,1100px);aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(240,140,90,.18) 0,rgba(240,140,90,.07) 30%,rgba(246,246,246,0) 62%);pointer-events:none}
+.blobwrap{position:relative;width:var(--bs);height:var(--bs);flex:none;transition:width .45s,height .45s;--bs:min(58vw,290px,34vh)}
+.stage.compact .blobwrap{--bs:min(22vw,90px,12vh)}
+#gl{width:100%;height:100%;display:block}
+.fallback{position:absolute;inset:8%;border-radius:47% 53% 50% 50%/52% 48% 52% 48%;background:radial-gradient(circle at 35% 30%,#fff 0,#e6e6e8 22%,#c9cacd 48%,#f0a275 70%,#ec6a2c 100%);display:none}
+.nogl .fallback{display:block}
+.eyes{position:absolute;left:50%;top:46%;display:flex;gap:calc(var(--bs)*.075);transform:translate(-50%,-50%);transition:transform .15s}
+.eyes i{display:block;width:calc(var(--bs)*.075);height:calc(var(--bs)*.03);min-height:4px;border-radius:9px;background:#141414;animation:blink 5.5s infinite}
+.talking .eyes i{animation:blink 5.5s infinite,talk .5s ease-in-out infinite}
+@keyframes blink{0%,95%,100%{transform:scaleY(1)}97%{transform:scaleY(.2)}}
+@keyframes talk{50%{transform:scaleY(1.6)}}
+.shadow{width:calc(var(--bs)*.55);height:12px;border-radius:50%;background:radial-gradient(rgba(0,0,0,.15),rgba(0,0,0,0) 70%);margin-top:-6px;flex:none}
+.stage.compact .shadow{display:none}
+.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:2px 0 6px}
+.facts span{background:var(--card);border:0;box-shadow:0 1px 6px rgba(0,0,0,.06);border-radius:999px;padding:4px 11px;font-size:13.5px;font-weight:500}
+.facts b{color:var(--ac);font-weight:600}
+.stage.compact .facts{display:none}
+.line{font-size:clamp(18px,2.3vw,22px);text-align:center;max-width:640px;min-height:2.4em;padding:0 6px;cursor:pointer;line-height:1.4;font-weight:450}
+.stage.compact .line{font-size:16.5px;min-height:1.5em}
+.stage.long .line{font-size:clamp(17px,2vw,20px);text-align:left;min-height:6.5em;max-width:620px}
+.stage.long .blobwrap{--bs:min(46vw,220px,28vh)}
+.stage.long .facts{display:none}
+.line .c{display:inline-block;width:2px;height:1.05em;background:var(--ac);vertical-align:-3px;margin-left:2px;animation:cur 1s steps(1) infinite}
+@keyframes cur{50%{opacity:0}}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:min(100%,580px);margin-top:8px}
+.opts button,.opts a{min-height:48px;border-radius:999px;border:0;box-shadow:0 2px 10px rgba(0,0,0,.07);background:var(--card);font-weight:500;font-size:15.5px;cursor:pointer;padding:10px 16px;text-decoration:none;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.25;opacity:0;transform:translateY(6px);animation:up .35s forwards}
+.opts button:hover,.opts a:hover{box-shadow:0 0 0 2px var(--ac)}
+.opts .main{background:var(--ac);color:#fff}
+@keyframes up{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.opts button,.opts a{opacity:1;transform:none}}
+.skip{font-size:13px;color:var(--mute);height:18px}
+@media(max-height:720px){.stage{gap:4px}.facts{display:none}.opts button,.opts a{min-height:44px;font-size:15px}}
+</style>
+<main class="stage" id="stage">
+<div class="glow"></div>
+<div class="blobwrap" id="bw"><div class="fallback"></div><canvas id="gl" aria-hidden="true"></canvas><div class="eyes" id="eyes" aria-hidden="true"><i></i><i></i></div></div>
+<div class="shadow"></div>
+<div class="facts"><span><b>7+ yrs</b> program leadership</span><span><b>PMP</b> certified</span><span>FedEx · Ex-Amazon</span><span>Open to US relocation</span></div>
+<div class="line" id="line" role="status" aria-live="polite"></div>
+<div class="skip" id="skip"></div>
+<div class="opts" id="opts"></div>
+</main>
 
-.about-mf .box-shadow-full {
-  padding-top: 4rem;
-  padding-bottom: 4rem;
-}
+<style>
+.dock{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%);width:min(calc(100% - 24px),700px);background:var(--card);border-radius:22px;box-shadow:0 6px 30px rgba(0,0,0,.09);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));padding:8px;z-index:9}
+.dock button,.dock a{border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 2px;border-radius:14px;font-size:12.5px;font-weight:500;text-decoration:none;cursor:pointer;min-height:52px;justify-content:center}
+.dock button:hover,.dock a:hover,.dock .cur{background:var(--soft)}
+.dock svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.dock .hot{color:var(--ac)}
+</style>
+<nav class="dock" aria-label="Main">
+<button type="button" data-go="bio"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>About</button>
+<button type="button" data-go="work"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg>Experience</button>
+<button type="button" data-go="how"><svg viewBox="0 0 24 24"><path d="M4 19h16M6 15l4-4 3 3 5-6"/></svg>Impact</button>
+<button type="button" data-go="projects"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>Projects</button>
+<button type="button" class="hot" data-go="contact"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Contact</button>
+<a href="https://www.linkedin.com/in/rishabradesh/"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn</a>
+</nav>
 
-.about-mf .about-img {
-  margin-bottom: 2rem;
-}
-
-.about-mf .about-img img {
-  margin-left: 10px;
-}
-
-
-.skill-mf .progress {
-  /* background-color: #cde1f8; */
-  margin: .5rem 0 1.2rem 0;
-  border-radius: 0;
-  height: .7rem;
-}
-
-.skill-mf .progress .progress-bar {
-  height: .7rem;
-  background-color: #ffbd39;
-}
-
-
-/* Animation styles */
-#typing-animation {
-  position: relative;
-  font-size: 30px;
-  font-weight: bold;
-  color: rgb(255, 255, 255);
-  overflow: hidden;
-  white-space: nowrap;
-  animation: typing 3s steps(20, end) infinite;
-}
-
-#typing-animation:before {
-  content: "";
-  /* position: absolute; */
-  top: 0;
-  left: 0;
-  width: 0;
-  height: 100%;
-  background-color: #ccc;
-  animation: typing-cursor 0.5s ease-in-out infinite;
-}
-
-@keyframes typing {
-  from {
-    width: 0;
-  }
-  to {
-    width: 100%;
-  }
-}
-
-@keyframes typing-cursor {
-  from {
-    width: 5px;
-  }
-  to {
-    width: 0;
-  }
-}
-
-
-/* project image zoom effect */
-
-.zoom-effect {
-  overflow: hidden;
-  transition: transform 0.3s ease-out;
-}
-
-.zoom-effect:hover {
-  transform: scale(1.1);
-}
-
-
+<style>
+.sheet{position:fixed;left:50%;top:calc(74px + min(12vh,90px) + 44px);bottom:calc(max(14px,env(safe-area-inset-bottom)) + 84px);transform:translate(-50%,24px);width:min(calc(100% - 24px),780px);overflow:auto;background:var(--card);border-radius:24px;box-shadow:0 12px 50px rgba(0,0,0,.12);padding:24px;z-index:7;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;overscroll-behavior:contain}
+.sheet.open{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
+.sheet h2{font-size:clamp(22px,2.8vw,27px);margin:0 0 6px;font-weight:600;letter-spacing:-.02em;padding-right:12px;line-height:1.15}
+.sheet .lead{margin:0 0 18px;color:var(--mute);font-size:15.5px;max-width:62ch}
+.sheet h3{font-size:12.5px;margin:22px 0 10px;font-weight:600;color:var(--mute);text-transform:none}
+.sheet{overflow:visible!important;padding:0!important;display:flex;flex-direction:column}
+.sheet .in{flex:1;overflow:auto;padding:24px;border-radius:24px;overscroll-behavior:contain}
+.x{position:absolute;top:-14px;right:-10px;width:44px;height:44px;border-radius:50%;border:0;background:var(--ink);color:#fff;cursor:pointer;font-size:20px;z-index:3;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+@media(max-width:600px){.sheet .in{padding:18px}.x{right:-4px}}
+.big{min-height:50px;border-radius:999px;border:0;font-weight:600;font-size:15.5px;cursor:pointer;text-decoration:none;display:flex;align-items:center;justify-content:center;padding:0 18px}
+.big.a{background:var(--ac);color:#fff}.big.k{background:var(--ink);color:#fff}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{background:var(--soft);border-radius:999px;padding:4px 9px;font-size:13px;font-weight:500}
+.chips span b{color:var(--ac);font-weight:650}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.kpis div{background:var(--soft);border-radius:16px;padding:14px}
+.kpis b{display:block;color:var(--ac);font-size:clamp(24px,3.4vw,30px);font-weight:700;line-height:1;letter-spacing:-.02em;margin-bottom:6px}
+.kpis span{font-size:13px;color:var(--mute);line-height:1.3;display:block}
+@media(max-width:600px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.row2{grid-template-columns:1fr}.sheet{padding:18px;top:calc(74px + min(12vh,90px) + 62px)}}
 </style>
 
+<style>
+.idc{display:grid;grid-template-columns:88px minmax(0,1fr);gap:16px;align-items:center;margin-bottom:16px}
+.idc img{width:88px;height:88px;border-radius:20px;object-fit:cover}
+.idc h2{padding-right:0}
+.idc p{margin:0 0 8px;color:var(--mute);font-size:15px}
+.sum{font-size:16.5px;line-height:1.6;margin:0 0 18px;max-width:66ch}
+.npn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 22px}
+.npn div{position:relative;padding-left:22px}
+.npn div::before{content:"";position:absolute;left:0;top:5px;width:10px;height:10px;border-radius:50%;border:2px solid var(--ac);background:#fff}
+.npn div:first-child::before{background:var(--ac)}
+.npn b{display:block;font-size:13px;color:var(--ac);font-weight:600;margin-bottom:4px}
+.npn p{margin:0;font-size:15px;line-height:1.5}
+mark{background:none;color:inherit;font-weight:600}
+.otc{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:20px;align-items:center;margin-top:18px;background:var(--soft);border-radius:20px;padding:14px}
+.otc figure{margin:0;position:relative;border-radius:14px;overflow:hidden;aspect-ratio:1}
+.otc img{width:100%;height:100%;object-fit:cover;display:block}
+.otc figcaption{position:absolute;left:8px;bottom:8px;background:rgba(255,255,255,.92);border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:500}
+.otc b{display:block;font-size:13px;color:var(--ac);font-weight:600;margin-bottom:4px}
+.otc p{margin:0 0 8px;font-size:15.5px}.otc p.m{color:var(--mute);font-size:14px;margin:0}
+@media(max-width:600px){.otc{grid-template-columns:minmax(0,1fr)}.otc figure{aspect-ratio:4/3}}
+.creds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.creds div{background:var(--soft);border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.35}
+.creds div b{display:block;font-size:14.5px;font-weight:600}
+.creds div span{color:var(--mute);font-size:13px}
+@media(max-width:600px){.npn,.creds{grid-template-columns:minmax(0,1fr)}.idc{grid-template-columns:64px minmax(0,1fr)}.idc img{width:64px;height:64px;border-radius:16px}}
+</style>
+<section class="sheet" id="s-bio" role="dialog" aria-labelledby="h-bio">
+<button class="x" type="button" data-close aria-label="Close">×</button>
+<div class="idc"><img src="img/rishab.webp" alt="Rishab Radesh" width="88" height="88"><div><h2 id="h-bio">Hi, I'm <em class="s">Rishab.</em></h2><p>Rishab Radesh, PMP · Program Manager at FedEx · Ex-Amazon · United States</p><div class="chips"><span><b>7+</b> years</span><span>PMP® certified</span><span>MS Engineering Management</span><span>Open to TPM roles</span></div></div></div>
+<p class="sum">Program Manager with 7+ years leading cross-functional technology programs across logistics, energy and e-commerce. I partner with senior leadership and engineering teams to turn strategy into executable roadmaps, manage risk and dependencies, and deliver measurable business value, from revenue growth to on-time delivery at enterprise scale.</p>
+<h3>Now, before and next</h3>
+<div class="npn">
+<div><b>Now</b><p><mark>Program Manager at FedEx.</mark> I work with <mark>senior leadership</mark>, architecture and engineering teams to set roadmap priorities, run governance across <mark>40+ strategic initiatives</mark> and keep executives informed on value delivery. I also <mark>build AI tools</mark> that cut planning effort by 80%.</p></div>
+<div><b>Before</b><p>Product Owner at <mark>Schneider Electric</mark>, Associate Manager at <mark>Shadowfax</mark> and Product Analyst at <mark>Amazon</mark>. I started as a <mark>mechanical engineer</mark>, so I'm comfortable going deep with technical teams.</p></div>
+<div><b>Next</b><p><mark>Technical Program Manager</mark> roles leading <mark>AI, cloud and platform programs</mark>. Open to relocating anywhere in the US, on-site, hybrid or remote.</p></div>
+</div>
+<div class="otc"><figure><img src="img/boston.webp" alt="Rishab on a rooftop overlooking a city skyline in autumn" loading="lazy"></figure><div><b>Off the clock</b><p>A lifelong <mark>Formula 1</mark> and <mark>Ferrari</mark> fan. I watch races the way I run programs: live data, fast trade-offs and a whole team executing one strategy under pressure. Away from the screen, I play <mark>tennis</mark> and run <mark>trails</mark>, and I built an AI agent that picks my running route each morning.</p><p class="m">Open to relocating anywhere in the US.</p></div></div>
+<h3>Certifications and education</h3>
+<div class="creds" id="creds"></div>
+</section>
 
-  </head>
-  <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
-	  
-	  
-    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
-	    <div class="container">
-	      <a class="navbar-brand" href="index.html">Rishab Radesh</a>
-	      <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
-	        <span class="oi oi-menu"></span> Menu
-	      </button>
+<style>
+.cos{display:flex;flex-direction:column;gap:10px}
+.co{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;align-items:start;padding:16px;border-radius:18px;background:var(--soft)}
+.logo{width:56px;height:56px;border-radius:14px;overflow:hidden;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;text-align:center;line-height:1.05;color:#fff}
+.logo img{width:100%;height:100%;object-fit:contain}
+.co .hd{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:baseline}
+.co .hd b{font-size:17px;font-weight:600}
+.co .hd span{font-size:13px;color:var(--mute)}
+.co .role{font-size:14px;color:var(--mute);margin-bottom:6px}
+.co p{margin:0 0 10px;font-size:15px}
+.roots{font-size:14px;color:var(--mute);margin:14px 2px 0}
+</style>
+<section class="sheet" id="s-work" role="dialog" aria-labelledby="h-work">
+<button class="x" type="button" data-close aria-label="Close">×</button>
+<h2 id="h-work">Where I've <em class="s">delivered</em></h2>
+<p class="lead">7+ years leading complex, cross-functional programs in logistics, energy and e-commerce, with results measured in revenue, cost savings and delivery at scale.</p>
+<div class="cos" id="cos"></div>
+<p class="roots">Engineering foundation: solar installation delivery at Solarify, research at the Indian Institute of Science and PLC automation at Bosch Rexroth.</p>
+</section>
 
-	      <div class="collapse navbar-collapse" id="ftco-nav">
-	        <ul class="navbar-nav nav ml-auto">
-	          <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
-	          <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
-	          <li class="nav-item"><a href="#resume-section" class="nav-link"><span>Resume</span></a></li>
-	          <li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
-	          <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
-	        </ul>
-	      </div>
-	    </div>
-	  </nav>
-	  <section id="home-section" class="hero">
-		  <div class="home-slider  owl-carousel">
-	       <div class="slider-item ">
-	      	<div class="overlay"></div>
-	         <div class="container">
-	          <div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end" data-scrollax-parent="true">
-	          	<div class="one-third js-fullheight order-md-last img" style="background-image:url(images/rr.jpg);">
-	          	 <div class="overlay"></div>
-	          	</div>
-		          <div class="one-forth d-flex  align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
-		          	<div class="text">
-		          		<span class="subheading">Hey There!</span>
-			            <h1 class="mb-4 mt-3">I'm <span>Rishab Radesh</span></h1>
+<style>
+.pill4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pp{background:var(--soft);border-radius:18px;padding:16px}
+.pp .n{font-size:13px;font-weight:600;color:var(--ac);margin-bottom:4px}
+.pp b{display:block;font-size:17px;font-weight:600;margin-bottom:6px;letter-spacing:-.01em}
+.pp p{margin:0 0 10px;font-size:14.5px;color:var(--mute)}
+@media(max-width:600px){.pill4{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sheet" id="s-how" role="dialog" aria-labelledby="h-how">
+<button class="x" type="button" data-close aria-label="Close">×</button>
+<h2 id="h-how">How I deliver <em class="s">impact</em></h2>
+<p class="lead">What a hiring manager gets: four things I do on every program, with the evidence behind each.</p>
+<div class="kpis" id="kpiHow"></div>
+<h3>The way I run programs</h3>
+<div class="pill4" id="pillars"></div>
+</section>
 
-						<!-- Element to contain animated typing -->
-						<span id="typing-animation"></span>
+<style>
+.team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.team div{background:var(--soft);border-radius:16px;padding:14px 16px}
+.team b{display:block;font-size:16px;font-weight:600;margin-bottom:4px}
+.team p{margin:0;font-size:14.5px;color:var(--mute)}
+@media(max-width:600px){.team{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sheet" id="s-team" role="dialog" aria-labelledby="h-team">
+<button class="x" type="button" data-close aria-label="Close">×</button>
+<h2 id="h-team">Working <em class="s">with me</em></h2>
+<p class="lead">For engineers, architects and product partners: what it's like to have me as your TPM.</p>
+<div class="team" id="team"></div>
+<h3>Technical toolkit</h3>
+<div class="chips" id="tools"></div>
+</section>
 
-						<script>
+<style>
+.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pc{display:flex;flex-direction:column;border-radius:18px;overflow:hidden;text-decoration:none;transition:transform .2s;background:var(--soft)}
+.pc:hover{transform:translateY(-2px)}
+.pc .im{aspect-ratio:16/9;background:#ddd;overflow:hidden}
+.pc .im img{width:100%;height:100%;object-fit:cover;display:block}
+.pc .tx{padding:12px 14px 14px}
+.pc .k{font-size:12.5px;font-weight:600;color:var(--ac)}
+.pc b{display:block;font-size:16px;margin:2px 0 4px;font-weight:600}
+.pc p{margin:0;font-size:14px;color:var(--mute)}
+.flow{aspect-ratio:auto!important;min-height:150px;background:linear-gradient(140deg,#1f2a44,#ec6a2c)!important;display:flex;flex-direction:column;justify-content:center;gap:7px;padding:16px;color:#fff;font-size:13px;font-weight:500}
+.flow span{background:rgba(255,255,255,.12);border-radius:8px;padding:5px 9px;align-self:flex-start}
+.flow span:last-child{background:rgba(255,255,255,.28)}
+@media(max-width:600px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sheet" id="s-projects" role="dialog" aria-labelledby="h-projects">
+<button class="x" type="button" data-close aria-label="Close">×</button>
+<h2 id="h-projects">Things I've <em class="s">built</em></h2>
+<p class="lead">AI agents, automation and data work I built hands-on, because a TPM who can build earns faster trust from engineers.</p>
+<div class="pgrid">
+<a class="pc" href="https://lnkd.in/eDPqMuFH"><div class="im flow"><span>Calendar + weather + air quality</span><span>OpenAI via n8n</span><span>Daily route email</span></div><div class="tx"><span class="k">AI agent</span><b>TrailSense ↗</b><p>Personal AI agent that picks the best trail run each morning and emails it before the day starts.</p></div></a>
+<div class="pc"><div class="im flow"><span>Program data</span><span>Built with Claude Code</span><span>Status decks + tracking UI</span></div><div class="tx"><span class="k">AI at work</span><b>Automated program reporting</b><p>AI-generated status decks and a tracking interface for an internal AI program, saving 7+ hours of reporting a week.</p></div></div>
+</div>
+<h3>Graduate projects</h3>
+<div class="pgrid" id="grad"></div>
+<div class="row2"><a class="big k" href="https://github.com/RishabRadesh">View GitHub</a><button class="big a" type="button" data-go="contact">Get in touch</button></div>
+</section>
 
-						// Initialize the typing animation
-						const typingAnimationElement = document.getElementById('typing-animation');
+<style>
+label{display:block;font-size:14px;font-weight:500;margin:10px 0 6px}
+input,textarea{width:100%;font:16px Geist,system-ui,sans-serif;padding:12px 14px;border-radius:14px;border:1.5px solid var(--line);background:#fafafa}
+textarea{min-height:110px;resize:vertical}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+</style>
+<section class="sheet" id="s-contact" role="dialog" aria-labelledby="h-contact">
+<button class="x" type="button" data-close aria-label="Close">×</button>
+<h2 id="h-contact">Write to <em class="s">Rishab.</em></h2>
+<p class="lead">Hiring for a TPM role, or want to compare notes on programs and AI? I read every message.</p>
+<form id="cform">
+<label for="cn">Your name</label><input id="cn" name="cn" autocomplete="name" required>
+<label for="ce">Your email</label><input id="ce" name="ce" type="email" autocomplete="email" required>
+<label for="cm">Message</label><textarea id="cm" name="cm" required></textarea>
+<div class="row2"><button class="big a" type="submit">Send message</button><a class="big k" href="https://www.linkedin.com/in/rishabradesh/">LinkedIn</a></div>
+<p class="note">Send opens your email app, addressed to radesh.rishabr@gmail.com.</p>
+</form>
+</section>
 
-						// Create an array of typing text
-						const typingTexts = [
-						'Product Manager',
-						'Program Management'
-						];
+<style>
+.snap{width:100%;border-collapse:collapse;font-size:15px;margin-bottom:6px}
+.snap th{text-align:left;font-weight:500;color:var(--mute);padding:10px 12px 10px 0;width:38%;vertical-align:top;border-top:1px solid var(--line)}
+.snap td{padding:10px 0;border-top:1px solid var(--line);font-weight:500}
+</style>
+<section class="sheet" id="s-quick" role="dialog" aria-labelledby="h-quick">
+<button class="x" type="button" data-close aria-label="Close">×</button>
+<div class="idc"><img src="img/rishab.webp" alt="" width="88" height="88"><div><h2 id="h-quick">The <em class="s">30-second</em> snapshot</h2><p>Everything for a first screen, in 30 seconds.</p></div></div>
+<table class="snap"><tbody id="snap"></tbody></table>
+<h3>Highlights</h3>
+<div class="kpis" id="kpiQ"></div>
+<div class="row2"><a class="big a" href="resume.pdf">Download resume</a><button class="big k" type="button" data-go="contact">Contact Rishab</button></div>
+</section>
 
-						// Create a function to display the typing animation for a given text
-						function playTypingAnimation(text) {
-						// Loop through each character and add it to the element
-						for (let i = 0; i < text.length; i++) {
-							setTimeout(() => {
-							typingAnimationElement.textContent += text[i];
-							}, i * 50); // Increase the delay to slow down the typing animation
-						}
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const stage=$("stage"),lineEl=$("line"),opts=$("opts"),skip=$("skip");
+const K=a=>a.map(([n,t])=>`<div><b>${n}</b><span>${t}</span></div>`).join("");
 
-						// Once the animation is complete, reset the text and start over
-						setTimeout(() => {
-							typingAnimationElement.textContent = '';
-							playTypingAnimation(typingTexts[(typingTexts.indexOf(text) + 1) % typingTexts.length]);
-						}, text.length * 80);
-						}
+/* ---------- data ---------- */
+const kpi={yrs:["7+","years leading cross-functional programs"],road:["$120M+","modernization roadmap enabled"],init:["40+","strategic initiatives governed"],ot:["+25%","on-time delivery"],zero:["0","outages in a critical cutover"],ai:["−80%","planning effort with AI tools"],rev:["+8%","revenue from a platform I shaped"],sku:["1M+","SKUs on a global product launch"]};
+$("kpiHow").innerHTML=K([kpi.init,kpi.zero,kpi.ai,kpi.rev]);
+$("kpiQ").innerHTML=K([kpi.yrs,kpi.road,kpi.ot,kpi.zero]);
 
-						// Start the typing animation loop
-						playTypingAnimation(typingTexts[0]);
+$("snap").innerHTML=[["Target role","Technical Program Manager"],["Experience","7+ years: FedEx, Schneider Electric, Shadowfax, Amazon"],["Current","Program Manager, FedEx (since Sep 2025)"],["Strengths","Program strategy, executive alignment, risk management, AI-driven automation"],["Certification","PMP® (Project Management Institute)"],["Education","MS Engineering Management, Northeastern (GPA 3.9)"],["Location","United States · open to relocation · on-site, hybrid or remote"]].map(([a,b])=>`<tr><th>${a}</th><td>${b}</td></tr>`).join("");
 
-						</script>
-					
-						<br>
-						<br>
-						<span class="subheading">Worked with:</span>
-						<div class="logo-container">
-							<img src="images/logo_1.jpg" alt="Company Logo 1" class="circular-logo">
-							<img src="images/logo_2.png" alt="Company Logo 2" class="circular-logo">
-							<img src="images/logo_3.png" alt="Company Logo 3" class="circular-logo">
-							<img src="images/logo_4.avif" alt="Company Logo 4" class="circular-logo">
-							<img src="images/logo_5.jpg" alt="Company Logo 5" class="circular-logo">
+const certs=[["Project Management Professional (PMP)®","Project Management Institute · 2026"],["MS, Engineering Management · GPA 3.9","Northeastern University"],["AI Skills Fest 2026","Microsoft · 2026"],["Citizen Learner, TQ Artificial Intelligence","FedEx · 2025"],["AI for Product Management","Pendo.io · 2025"],["Product Analytics","Pendo.io · 2025"],["Leadership Fellow","National Black MBA Association · 2024"],["BE, Mechanical Engineering","RNS Institute of Technology"]];
+$("creds").innerHTML=certs.map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join("");
 
-						  </div>
-						<!-- Place this div right after your logo container -->
-						<!-- Place this div right after your logo container -->
-						<div class="additional-container">
-							<span class="additional-text">And many more....</span>
-						  </div>
-						<br>
-			            <h2>Product Manager</h2>
-						<!-- <h2 class="d-flex" style="margin-bottom: 0">With over 5 years of experience</h2> -->
-						<!-- <br> -->
-			            <p class="button-group">
-							<a href="https://www.linkedin.com/in/rishabradesh" class="btn btn-primary py-3 px-4">LinkedIn</a>
-							<a href="https://drive.google.com/file/d/1IJHbYOf2qoIkZWGvRcsYJhdW2Jry6oaN/view?usp=drive_link" class="btn btn-primary py-3 px-4">Download CV</a>
-						</p>	
-		            </div>
-		          </div>
-	        	</div>
-	        </div>
-	      </div>
-		</div>
-    </section>
+const L=(src,alt)=>`<img src="${src}" alt="${alt} logo">`,T=(txt,c)=>`<span style="background:${c};width:100%;height:100%;display:flex;align-items:center;justify-content:center">${txt}</span>`;
+const cos=[
+["FedEx",T("FedEx","#4d148c"),"Program Manager","Sep 2025 – present","Partner with senior leadership, architecture and engineering to prioritize and govern a $120M+ modernization roadmap, lead operational readiness for critical transitions, and drive build-vs-buy decisions.",[["$120M+","roadmap"],["40+","initiatives"],["+25%","on-time delivery"],["0","outages in cutover"]]],
+["Schneider Electric",L("img/schneider.webp","Schneider Electric"),"Product Owner Intern","May 2024 – Jan 2025","Owned product launches end to end: a global forecasting product, a North America go-to-market rollout and an ROI case that cut operating costs.",[["1M+","SKUs, 4 regions"],["98%","adoption"],["$55K","annual savings"],["Selected","from 1,000+ interns"]]],
+["Shadowfax",L("img/shadowfax.webp","Shadowfax"),"Associate Manager","Aug 2021 – Aug 2023","Shaped product strategy for logistics platforms in a fast-scaling last-mile delivery network.",[["+8%","revenue"],["+32%","efficiency"],["+97%","sorting productivity"],["2","company awards"]]],
+["Amazon",L("img/amazon.webp","Amazon"),"Product Analyst","Feb 2020 – Aug 2021","Ran global onboarding programs and built analytics that protected marketplace trust across North America and Europe.",[["15K+","sellers analyzed"],["−10%","counterfeit escalations"],["−30%","training time"]]],
+["Northeastern University",T("NU","#c8102e"),"MS, Engineering Management","Graduate degree","Graduated with a 3.9 GPA and served as Vice President of the Aspiring Product Managers Club.",[["3.9","GPA"]]]
+];
+$("cos").innerHTML=cos.map(([n,lg,r,y,p,ch])=>`<div class="co"><div class="logo">${lg}</div><div><div class="hd"><b>${n}</b><span>${y}</span></div><div class="role">${r}</div><p>${p}</p><div class="chips">${ch.map(([a,b])=>`<span><b>${a}</b> ${b}</span>`).join("")}</div></div></div>`).join("");
 
+const pillars=[["Strategy to roadmap","Turn strategy into plans teams can execute","Multi-quarter roadmaps, OKRs and governance across 40+ initiatives.",[["+25%","on-time delivery"]]],["Executive alignment","Give leaders the data to decide","Partnered with senior leadership on a 37-capability cloud MVP that settled a build-vs-buy decision.",[["Build","in-house, decided"]]],["Risk and readiness","Protect the business during change","Directed readiness for 60 high-risk systems through a critical North America transition.",[["0","production outages"],["100%","uptime"]]],["Automation and AI","Give teams their time back","Built AI tools with API integrations for planning and reporting.",[["−80%","planning effort"],["7+ hrs","saved weekly"]]]];
+$("pillars").innerHTML=pillars.map(([n,t,p,ch])=>`<div class="pp"><div class="n">${n}</div><b>${t}</b><p>${p}</p><div class="chips">${ch.map(([a,b])=>`<span><b>${a}</b> ${b}</span>`).join("")}</div></div>`).join("");
 
+$("team").innerHTML=[["Clear ownership","RACI frameworks across 20+ technical programs, so everyone knows who decides what."],["Technical fluency","Comfortable with APIs, integrations, cloud and architecture trade-offs, with a mechanical engineering background."],["I build, too","I prototype with Claude Code, n8n and Python before asking engineers for time."],["Agile in practice","Scrum, Kanban and SAFe, tuned to the team rather than run by the book."]].map(([a,b])=>`<div><b>${a}</b><p>${b}</p></div>`).join("");
+$("tools").innerHTML="Jira,Confluence,Azure DevOps,Google Cloud (GCP),APIs & integrations,SQL,Python,Claude,n8n,Tableau,Power BI,Microsoft Project,GitHub".split(",").map(x=>`<span>${x}</span>`).join("");
 
-    <section class="ftco-about img ftco-section ftco-no-pb" id="about-section">
-    	<div class="container">
-			<div class="row">
-				<div class="row d-flex align-items-stretch">
-				<!-- <div class="row d-flex"> -->
-					<div class="col-md-6 col-lg-5 d-flex">
-						<div class="img-about img d-flex align-items-stretch">
-							<div class="overlay">
-								<div class="row">
-									<div class="col-sm-6 col-md-5">
-									  <div class="about-img">
-										<img src="images/about-rr.png" class="img-fluid rounded b-shadow-a" alt="">
-									  </div>
-									</div>
-									<!-- Details next to profile image -->
-									<div class="col-sm-6 col-md-7">
-									  <div class="about-info">
-										<p><span class="title-s">Name: </span> <span>Rishab Radesh</span></p>
-										<p><span class="title-s">College: </span> <span>Northeastern University</span></p>
-										<p><span class="title-s">Degree: </span> <span>Masters in Engineering Management</span></p>
-									  </div>
-									</div>
-								  </div>
+$("grad").innerHTML=[["img/p1.webp","Data analysis","Electricity prices across the US","Interactive Python dashboard comparing prices by state.","https://github.com/RishabRadesh/A-Comparative-Analysis-of-Electricity-Prices-across-the-US"],["img/p2.webp","Product strategy","FridgeMate-Luxe","Smart-fridge concept from market sizing to launch roadmap.","https://github.com/RishabRadesh/FridgeMate-Luxe"],["img/p3.webp","Data visualization","Netflix content landscape","Tableau dashboard of global and genre viewing trends.","https://github.com/RishabRadesh/Tableau-Dashboard"],["img/p4.webp","Prototyping","Restaurant app","High-fidelity Figma prototype of an ordering app.","https://github.com/RishabRadesh/Restaurant-App"],["img/p5.webp","Data analysis","Health behaviour analysis","Python visualizations of key US health concerns.","https://github.com/RishabRadesh/Health-Behaviour-Analysis"]].map(([im,k,t,p,u])=>`<a class="pc" href="${u}"><div class="im"><img src="${im}" alt="" loading="lazy"></div><div class="tx"><span class="k">${k}</span><b>${t} ↗</b><p>${p}</p></div></a>`).join("");
 
-								<div class="skill-mf">
-									<p class="title-s">Skills</p>
-									<span>Agile Methodoligies</span> <span class="pull-right">95%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 95%;" aria-valuenow="95" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-									<span>Go-to Market Strategies</span> <span class="pull-right">85%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 95%" aria-valuenow="85" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-									<span>Data Visualization</span> <span class="pull-right">90%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-									<span>Statistical Analysis</span> <span class="pull-right">85%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-									<span>Trello and Jira</span> <span class="pull-right">95%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 95%" aria-valuenow="80" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-					
-					<div class="col-md-6 col-lg-7 pl-lg-5 pb-5">
-						<div class="row justify-content-start pb-3">
-							<div class="col-md-12 heading-section ftco-animate">
-								
-								<h1 class="big">About</h1>
-								<h2 class="mb-4">About Me</h2>
-								<p class="profile-text">I'm at my best when pulling apart complex problems and figuring out what's actually going on</p>
-								
-								<p>With 5+ years of experience across various industries, I bring a unique blend of technical depth, business insight & user empathy. 
-								I’ve led product strategy and execution on cross-functional projects, working closely with engineering, marketing, and design teams to deliver impactful outcomes.
-								</p>
-								<p>Whether it’s defining a roadmap, shipping MVPs, or analyzing user feedback—I thrive at the intersection of people, data, and product.</p>
-								<ul class="about-info mt-4 px-md-0 px-2">
-									<li class="d-flex"><span>Profile:</span> <span>Product Owner &amp; Supply Chain Engineer</span></li>
-									<li class="d-flex"><span>Domain:</span> <span>Digital Power, Ecommerce &amp; Automation</span></li>
-									<li class="d-flex"><span>Education:</span> <span>Master of Science</span></li>
-									<li class="d-flex"><span>Tools:</span> <span>Figma, Microsoft Power BI, Python, HTML, AutoCAD, SQL, SAP &amp; Tableau</span></li>
-									<li class="d-flex"><span>Other Skills:</span> <span>PFMEA, Kaizen, Excel, Six Sigma, JIRA &amp; Notion</span></li>
-									<li class="d-flex"><span>Interest:</span> <span>Formula 1, Traveling, Fitness</span></li>
-									
-								</ul>
-							</div>
-						</div>
+/* ---------- conversation (one spoken paragraph per step, ends with a question) ---------- */
+const MENU=[{t:"Experience",go:"work"},{t:"Impact",go:"how"},{t:"Projects",go:"projects"},{t:"Off the clock",go:"hobbies"}];
+const S={
+ hello:{say:"Hey there, and welcome to Rishab's portfolio! I'm Milo, his assistant. Think of me as his milestone tracker. Want the quick version, or the full story?",opts:[{t:"Quick version",go:"quick",main:1},{t:"Full story",go:"full"},{t:"I'm hiring a TPM",go:"snap"},{t:"I'm on an engineering team",go:"team"}]},
+ quick:{say:"Here's Rishab in thirty seconds. He's a PMP-certified program manager with seven-plus years leading cross-functional technology programs. Today he's at FedEx, working with senior leadership on a $120M+ modernization roadmap. Before that: Schneider Electric, Shadowfax and Amazon. He builds his own AI tools, too. What would you like to know more about?",opts:MENU},
+ full:{say:"Rishab started out as a mechanical engineer in Bangalore, the kind who takes engines apart for fun. He moved into analytics at Amazon, then built logistics products at Shadowfax. He came to the US for a master's in Engineering Management, graduating with a 3.9, and launched a global forecasting product at Schneider Electric. Today he's a Program Manager at FedEx, and he's ready for his next Technical Program Manager role. Where should I go next?",opts:MENU},
+ hobbies:{say:"Off the clock, Rishab is a lifelong Formula 1 and Ferrari fan. He'll tell you a race is a program in fast-forward: live data, quick trade-offs, and a whole team executing one strategy. He also plays tennis and runs trails, and he built an AI agent that picks his route every morning. What else would you like to know?",opts:[{t:"See that AI agent",go:"projects"},{t:"Experience",go:"work"},{t:"Impact",go:"how"},{t:"Contact Rishab",go:"contact",main:1}]},
+ menu:{say:"What else would you like to know?",opts:[{t:"Quick version",go:"quick"},...MENU.slice(0,3),{t:"Recruiter snapshot",go:"snap",main:1},{t:"Off the clock",go:"hobbies"}]},
+ snap:{say:"Great! Here's everything you need for a first screen.",sheet:"quick"},
+ how:{say:"Here's how Rishab delivers results, with the numbers to back it up.",sheet:"how"},
+ team:{say:"Here's what it's like to have Rishab as your program manager.",sheet:"team"},
+ bio:{say:"Here's Rishab: where he is now, where he's been, and where he's headed.",sheet:"bio"},
+ work:{say:"Four companies, each with measurable business results.",sheet:"work"},
+ projects:{say:"Here's what Rishab has built with his own hands.",sheet:"projects"},
+ resume:{say:"Here's his resume. One page, no fluff.",opts:[{t:"Open resume (PDF)",href:"resume.pdf",main:1},{t:"Recruiter snapshot",go:"snap"},{t:"↩ Back",go:"menu"}]},
+ contact:{say:"You can write to him right here, or find him on LinkedIn.",sheet:"contact"}
+};
 
+/* ---------- voice: text types in sync with speech ---------- */
+let voiceOn=false,voice=null,unlocked=false;
+const synth=window.speechSynthesis;
+function pickVoice(){
+  if(!synth)return;const vs=synth.getVoices().filter(v=>/^en(-|_)/i.test(v.lang));
+  const pref=["Samantha","Microsoft Aria Online","Microsoft Jenny Online","Microsoft Ava Online","Google US English","Ava","Allison","Karen","Serena","Microsoft Zira"];
+  voice=pref.map(p=>vs.find(v=>v.name.includes(p))).find(Boolean)||vs.find(v=>/en-US/i.test(v.lang))||vs[0]||null;
+}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice}
+const spoken=t=>t.replace(/\$120M\+/g,"120 million dollar").replace(/PMP/g,"P M P").replace(/TPM/g,"T P M").replace(/AI/g,"A I");
+function setVoiceUI(){const b=$("voice");b.setAttribute("aria-pressed",voiceOn);$("vlab").textContent=voiceOn?"Sound on":"Hear Milo";b.classList.toggle("cta",!voiceOn);$("wave").setAttribute("opacity",voiceOn?"1":".25")}
+$("voice").addEventListener("click",e=>{e.stopPropagation();voiceOn=!voiceOn;setVoiceUI();unlocked=true;if(!voiceOn){synth&&synth.cancel()}else{replay()}});
+addEventListener("pointerdown",()=>{unlocked=true},{once:true});
 
-						<!-- <div class="counter-wrap ftco-animate d-flex mt-md-3">
-							<div class="text">
-								<p class="mb-4">
-									<span class="number" data-number="30">0</span> <span>+</span>
-									<span>&nbsp; Projects completed</span>
-								</p>
-								<p><a href="https://drive.google.com/file/d/1sRbAoGhHI9FpqzgtqFIybaSuBDy8r4Ze/view?usp=sharing" class="btn btn-primary py-3 px-3">Download CV</a></p>
-							</div>
-						</div> -->
-					</div>
-				</div>
-			</div>
-		</div>
-    </section>
-	<section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
-		<div class="container">
-		  <div class="row d-md-flex align-items-center">
-			<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-			  <div class="block-18">
-				<div class="text">
-				  <strong class="number" data-number="18">0</strong>
-				  <span>Achievements</span>
-				</div>
-			  </div>
-			</div>
-			<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-			  <div class="block-18">
-				<div class="text">
-				  <strong class="number" data-number="36">0</strong>
-				  <span>Projects</span>
-				</div>
-			  </div>
-			</div>
-			<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-			  <div class="block-18">
-				<div class="text">
-				  <strong class="number" data-number="12"></strong>
-				  <span>Products Developed</span>
-				</div>
-			  </div>
-			</div>
-			<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-			  <div class="block-18">
-				<div class="text">
-				  <strong class="number" data-number="5">0</strong>
-				  <span>Years of Experience</span>
-				</div>
-			  </div>
-			</div>
-		  </div>
-		</div>
+/* ---------- typing ---------- */
+let run=0,txt="",shown=0,tm=null,state="hello",done=false;
+function render(n,caret){lineEl.textContent=txt.slice(0,n);if(caret){const c=document.createElement("span");c.className="c";lineEl.appendChild(c)}}
+function finish(){if(done)return;done=true;clearInterval(tm);stage.classList.remove("talking");render(txt.length);showOpts()}
+function showOpts(){
+  const o=S[state].opts||[];
+  opts.innerHTML=o.map((o,i)=>o.href?`<a href="${o.href}" class="${o.main?"main":""}" style="animation-delay:${i*60}ms">${o.t}</a>`:`<button type="button" data-go="${o.go}" class="${o.main?"main":""}" style="animation-delay:${i*60}ms">${o.t}</button>`).join("");
+  skip.textContent="";
+}
+function typeAt(cps){
+  const id=run;clearInterval(tm);
+  tm=setInterval(()=>{if(id!==run)return clearInterval(tm);shown=Math.min(txt.length,shown+1);render(shown,true);if(shown>=txt.length&&!(voiceOn&&unlocked&&synth&&synth.speaking))finish()},1000/cps);
+}
+function replay(){
+  if(!synth||!voiceOn||!unlocked)return;
+  synth.cancel();const id=run,sp=spoken(txt);
+  try{
+    const u=new SpeechSynthesisUtterance(sp);if(voice)u.voice=voice;u.rate=1.02;u.pitch=1.06;
+    u.onboundary=e=>{if(id!==run)return;const k=Math.round((e.charIndex/sp.length)*txt.length);if(k>shown){shown=k;render(shown,true)}};
+    u.onend=()=>{if(id===run)finish()};
+    u.onerror=()=>{if(id===run)typeAt(40)};
+    synth.speak(u);typeAt(sp.length>140?15:14);
+  }catch(e){typeAt(40)}
+}
+function go(key){
+  if(!S[key])return;
+  closeSheets();synth&&synth.cancel();
+  state=key;run++;clearInterval(tm);done=false;
+  const n=S[key];txt=n.say;shown=0;opts.innerHTML="";
+  skip.textContent=txt.length>70?"Tap the text to skip ahead":"";
+  stage.classList.toggle("compact",!!n.sheet);
+  stage.classList.toggle("long",txt.length>110);
+  document.querySelectorAll(".dock [data-go]").forEach(b=>b.classList.toggle("cur",b.dataset.go===key));
+  if(n.sheet)openSheet("s-"+n.sheet);
+  if(reduce){render(txt.length);finish();if(voiceOn&&unlocked)replay();return}
+  stage.classList.add("talking");
+  if(voiceOn&&unlocked&&synth)replay();else typeAt(45);
+}
+lineEl.addEventListener("click",()=>{synth&&synth.cancel();run++;finish()});
+document.addEventListener("click",e=>{const b=e.target.closest("button[data-go]");if(b)go(b.dataset.go)});
+setVoiceUI();
 
+/* ---------- sheets ---------- */
+document.querySelectorAll('.sheet').forEach(sh=>{const x=sh.querySelector('.x'),w=document.createElement('div');w.className='in';[...sh.childNodes].forEach(n=>{if(n!==x)w.appendChild(n)});sh.appendChild(w)});
+function openSheet(id){const s=$(id);s.querySelector('.in').scrollTop=0;s.classList.add("open")}
+function closeSheets(){document.querySelectorAll(".sheet.open").forEach(s=>s.classList.remove("open"))}
+document.querySelectorAll("[data-close]").forEach(b=>b.addEventListener("click",()=>go("menu")));
+addEventListener("keydown",e=>{if(e.key==="Escape"&&document.querySelector(".sheet.open"))go("menu")});
+$("cform").addEventListener("submit",e=>{
+  e.preventDefault();
+  const n=$("cn").value.trim(),m=$("cm").value.trim(),em=$("ce").value.trim();
+  location.href=`mailto:radesh.rishabr@gmail.com?subject=${encodeURIComponent("Hello from your portfolio, from "+n)}&body=${encodeURIComponent(m+"\n\n"+n+" ("+em+")")}`;
+});
 
-	
-    <section class="ftco-section ftco-no-pb" id="resume-section">
-    	<!-- <div class="container">
-    		<div class="row justify-content-center pb-5">
-          <div class="col-md-10 heading-section text-center ftco-animate">
-          	<h1 class="big big-2">Summary</h1>
-            <h2 class="mb-4">Summary</h2>
-            <p>Results-driven Product Manager with 4+ years of experience in e-commerce, technology, and energy. Proven track record developing data-
-				driven strategies, enhancing user experience, and driving growth through innovation and cross-functional leadership.</p>
-          </div>
-        </div> -->
+/* ---------- eyes follow pointer ---------- */
+const eyes=$("eyes"),bw=$("bw");
+addEventListener("pointermove",e=>{
+  if(reduce)return;const r=bw.getBoundingClientRect();
+  const dx=Math.max(-1,Math.min(1,(e.clientX-(r.left+r.width/2))/500)),dy=Math.max(-1,Math.min(1,(e.clientY-(r.top+r.height/2))/500));
+  eyes.style.transform=`translate(calc(-50% + ${(dx*r.width*.06).toFixed(1)}px), calc(-50% + ${(dy*r.height*.04).toFixed(1)}px))`;
+},{passive:true});
 
-		<div class="row">
-			<h1 class="big-4">Experience</h1>
-			<div class="underline"></div>
-		</div>
-		<br>
-		
-		<div class="row">
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">May 2024 - Jan 2025</span>
-						<h2>Product Owner & Quality Engineer Co-op</h2>
-						<span class="position">Schneider Electric - </span>
-						<span class="mt-4">Mechanicsburg, Pennsylvania</span>
-						<p class="mt-4">SE, a global leader in energy management and automation, where I contributed to the residential power distribution segment.
-							<ul>
-								<li>Bridged product, quality, and operations by identifying <span style="color: white; font-weight: bold;">customer pain points</span> from unstructured support logs and converting them into 
-									<span style="color: white; font-weight: bold;">structured, ML-ready datasets</span> — laying the foundation for future <span style="color: white; font-weight: bold;">predictive analytics tools</span>.</li>
-								<li>Co-led product roadmap & GTM strategy for circuit breakers & meter enclosures, developing <span style="color: white; font-weight: bold;">marketing documentation</span> & segmentation strategy 
-									with Engineering, Sales & Offer Management teams—accelerating <span style="color: white; font-weight: bold;">launch readiness by 30%</span> & ensuring a seamless transition for over 150 SKUs.</li>
-							</ul>
-						</p>
-					</div>
+/* ---------- blob (WebGL) ---------- */
+function blob(){
+  const cv=$("gl");
+  if(!window.THREE)throw 0;
+  const R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
+  R.setPixelRatio(Math.min(devicePixelRatio,2));
+  const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(32,1,.1,10);cam.position.z=4.4;
+  const noise=`vec3 m289(vec3 x){return x-floor(x*(1./289.))*289.;}vec4 m289(vec4 x){return x-floor(x*(1./289.))*289.;}vec4 pm(vec4 x){return m289(((x*34.)+1.)*x);}vec4 ti(vec4 r){return 1.79284291400159-.85373472095314*r;}
+  float sn(vec3 v){const vec2 C=vec2(1./6.,1./3.);const vec4 D=vec4(0.,.5,1.,2.);vec3 i=floor(v+dot(v,C.yyy));vec3 x0=v-i+dot(i,C.xxx);vec3 g=step(x0.yzx,x0.xyz);vec3 l=1.-g;vec3 i1=min(g.xyz,l.zxy);vec3 i2=max(g.xyz,l.zxy);vec3 x1=x0-i1+C.xxx;vec3 x2=x0-i2+C.yyy;vec3 x3=x0-D.yyy;i=m289(i);vec4 p=pm(pm(pm(i.z+vec4(0.,i1.z,i2.z,1.))+i.y+vec4(0.,i1.y,i2.y,1.))+i.x+vec4(0.,i1.x,i2.x,1.));float n_=.142857142857;vec3 ns=n_*D.wyz-D.xzx;vec4 j=p-49.*floor(p*ns.z*ns.z);vec4 x_=floor(j*ns.z);vec4 y_=floor(j-7.*x_);vec4 x=x_*ns.x+ns.yyyy;vec4 y=y_*ns.x+ns.yyyy;vec4 h=1.-abs(x)-abs(y);vec4 b0=vec4(x.xy,y.xy);vec4 b1=vec4(x.zw,y.zw);vec4 s0=floor(b0)*2.+1.;vec4 s1=floor(b1)*2.+1.;vec4 sh=-step(h,vec4(0.));vec4 a0=b0.xzyw+s0.xzyw*sh.xxyy;vec4 a1=b1.xzyw+s1.xzyw*sh.zzww;vec3 p0=vec3(a0.xy,h.x);vec3 p1=vec3(a0.zw,h.y);vec3 p2=vec3(a1.xy,h.z);vec3 p3=vec3(a1.zw,h.w);vec4 norm=ti(vec4(dot(p0,p0),dot(p1,p1),dot(p2,p2),dot(p3,p3)));p0*=norm.x;p1*=norm.y;p2*=norm.z;p3*=norm.w;vec4 m=max(.6-vec4(dot(x0,x0),dot(x1,x1),dot(x2,x2),dot(x3,x3)),0.);m=m*m;return 42.*dot(m*m,vec4(dot(p0,x0),dot(p1,x1),dot(p2,x2),dot(p3,x3)));}`;
+  const U={t:{value:0},k:{value:0}};
+  const mat=new THREE.ShaderMaterial({uniforms:U,transparent:true,extensions:{derivatives:true},
+   vertexShader:noise+`uniform float t,k;varying vec3 vP,vO;void main(){vec3 p=position;float d=sn(p*1.1+vec3(0.,t*.22,t*.1))*(.10+k*.05)+sn(p*2.4+t*.4)*.018;p+=normal*d;vO=position;vec4 mv=modelViewMatrix*vec4(p,1.);vP=mv.xyz;gl_Position=projectionMatrix*mv;}`,
+   fragmentShader:noise+`uniform float t;varying vec3 vP,vO;void main(){vec3 N=normalize(cross(dFdx(vP),dFdy(vP)));vec3 V=normalize(-vP);float fr=pow(1.-max(dot(N,V),0.),2.2);vec3 L=normalize(vec3(-.6,.8,.7));float df=max(dot(N,L),0.);float sp=pow(max(dot(reflect(-L,N),V),0.),36.);
+   float sw=sn(vO*1.9+vec3(t*.12,-t*.08,t*.05))*.5+.5;float o=smoothstep(.35,.85,sw*.7+(-vO.y*.55+.15));
+   vec3 silver=mix(vec3(.70,.71,.74),vec3(.96,.96,.97),df*.8+.2);vec3 orng=mix(vec3(.93,.42,.17),vec3(.99,.72,.55),sn(vO*4.+t*.2)*.5+.5);
+   vec3 c=mix(silver,orng,o*.85);c=mix(c,vec3(1.),fr*.55);c+=sp*.9;gl_FragColor=vec4(c,.97);}`});
+  const mesh=new THREE.Mesh(new THREE.IcosahedronGeometry(1,64),mat);sc.add(mesh);
+  function size(){const w=cv.clientWidth,h=cv.clientHeight;if(!w)return;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}
+  const ro=new ResizeObserver(size);ro.observe(cv);size();
+  let k=0;
+  (function loop(ts){
+    const talk=stage.classList.contains("talking")?1:0;k+=(talk-k)*.06;U.k.value=k;
+    if(!reduce)U.t.value=ts/1000;
+    mesh.rotation.y=reduce?0:ts/9000;
+    const s=1+Math.sin(ts/260)*.025*k;mesh.scale.set(s,1/s,s);
+    R.render(sc,cam);
+    if(!reduce)requestAnimationFrame(loop);
+  })(0);
+}
 
-				</div>
+try{blob()}catch(e){document.body.classList.add("nogl")}
 
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">Aug 2021 - Aug 2023</span>
-						<h2>Associate Product Manager</h2>
-						<span class="position">Shadowfax Technologies - </span>
-						<span class="mt-4">Bengaluru, India</span>
-						<p class="mt-4">Shadowfax, A last-mile logistics startup transforming e-commerce supply chain through scalable, tech-driven fulfillment solutions. 
-							<ul>
-								<li> Embedded <span style="color: white; font-weight: bold;">Agile workflows</span> into cross-functional collaboration between design, engineering, and warehouse teams—shipping a <span style="color: white; font-weight: bold;">user friendly UI</span>
-									that reduced onboarding time by <span style="color: white; font-weight: bold;">60%</span> and enhanced productivity across logistics hubs.
-									</li>
-								<li>Led end-user research and <span style="color: white; font-weight: bold;">iterative sprint cycles</span> to design a responsive <span style="color: white; font-weight: bold;">parcel sorting tool</span>, delivering
-									<span style="color: white; font-weight: bold;">950+ parcels/hour</span> throughput without <span style="color: white; font-weight: bold;">infrastructure upgrades</span> by aligning ops feedback with <span style="color: white; font-weight: bold;">agile sprint priorities</span> and realtime worflow needs.
-									</li>
-							</ul>
-						</p>
-					</div>
-
-				</div>
-
-
-			</div>
-
-			<div class="row">
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">Feb 2020 - Aug 2021</span>
-						<h2>Product Risk Investigator</h2>
-						<span class="position">Amazon Development Center - </span>
-						<span class="mt-4">Bengaluru, India</span>
-						<p class="mt-4">Amazon, Global e-commerce leader where I worked on product risk & fraud prevention systems within digital marketplace ecosystem. 
-							<ul>
-								<li>Collaborated with <span style="color: white; font-weight: bold;">fraud analysts and product teams</span> to optimize investigation workflows, cutting manual review backlog 
-									by over <span style="color: white; font-weight: bold;">20%</span>, while increasing high-risk seller detection accuracy across <span style="color: white; font-weight: bold;">North America and Europe</span>.
-
-								</li>
-								<li>Designed a smart triage process for new seller accounts by leveraging behavior-based risk scoring, reducing account escalations by <span style="color: white; font-weight: bold;">12%</span> 
-									and improving investigation response time by <span style="color: white; font-weight: bold;">18%</span> within the first quarter of deployment.
-									</li>
-							</ul>
-						</p>
-					</div>
-
-				</div>
-
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">Jul 2019 - Feb 2020</span>
-						<h2>Graduate Engineer Trainee</h2>
-						<span class="position">Solarify India Pvt Ltd - </span>
-						<span class="mt-4">Bengaluru, India</span>
-						<p class="mt-4">Solarify India specializes in providing solar energy solutions for residential, commercial, and industrial sectors. 
-							<ul>
-								<li>Built a scalable customization model for solar rooftop systems by combining <span style="color: white; font-weight: bold;">user profiles</span> and regional 
-									power data, enabling faster proposal cycles and a <span style="color: white; font-weight: bold;">40%</span> higher conversion rate in client sign-offs.
-									</li>
-								<li>Directed multi-phase solar rollouts for urban clients, synchronizing design, sourcing, and installation 
-									workflows—delivering all projects on <span style="color: white; font-weight: bold;">schedule and under budget</span>, even during peak installation periods.
-									</li>
-							</ul>
-						</p>
-					</div>
-
-				</div>
-
-
-			</div>
-
-
-		<br>
-		<br>
-
-		<div class="row">
-			<h1 class="big-4">Education</h1>
-			<div class="underline"></div>
-		</div>
-		<br>
-		
-			<div class="row">
-    			<div class="col-md-6">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">2023-2025</span>
-    					<h2>Master of Science (M.Sc)</h2>
-						<h2>Engineering Management</h2>
-    					<span class="mt-4">Northeastern University - </span>
-						<span class="mt-4">College of Engineering </span>
-						<p><span class="mt-4">Boston, MA </span></p>
-						
-    				</div>
-    			</div>
-
-    			<div class="col-md-6">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">2015-2019</span>
-    					<h2>Bachelor of Engineering (B.E)</h2>
-						<h2>Mechanical Engineering</h2>
-    					<span class="mt-4">RNSIT - </span>
-						<span class="mt-4">VISVESVARAYA TECHNOLOGICAL UNIVERSITY </span>
-						<p><span class="mt-4">Bengaluru, India </span></p>
-    				</div>
-				</div>
-    		</div>
-
-    		<!-- <div class="row justify-content-center mt-5">
-    			<div class="col-md-6 text-center ftco-animate">
-    				<p><a href="https://drive.google.com/file/d/1sRbAoGhHI9FpqzgtqFIybaSuBDy8r4Ze/view?usp=sharing" class="btn btn-primary py-4 px-5">Download CV</a></p>
-    			</div>
-    		</div> -->
-    	</div>
-    </section>
-
-   
-
-    <section class="ftco-section" id="project-section">
-      <div class="container">
-        <div class="row justify-content-center mb-5 pb-5">
-          <div class="col-md-7 heading-section text-center ftco-animate">
-            <h1 class="big big-2">Projects</h1>
-            <h2 class="mb-4">Projects</h2>
-            <p>A curated selection of projects showcasing my work in <span style="color: white; font-weight: bold;">Product Strategy</span>, <span style="color: white; font-weight: bold;">Data storytelling</span> and <span style="color: white; font-weight: bold;">User-Centric Design</span>.</p>
-          </div>
-        </div>
-        <div class="row d-flex">
-          <div class="col-md-4 d-flex ftco-animate">
-          	<div class="blog-entry justify-content-end">
-              <a href="https://github.com/RishabRadesh/A-Comparative-Analysis-of-Electricity-Prices-across-the-US.git" class="block-20 zoom-effect" style="background-image: url('images/proj_1.jpeg');">
-              </a>
-              <div class="text mt-3 float-right d-block">
-
-                <h3 class="heading"><a href="https://github.com/RishabRadesh/A-Comparative-Analysis-of-Electricity-Prices-across-the-US.git">Comparative Analysis of Electricity Prices across the US</a></h3>
-                <p>Created an interactive dashboard using Python to understand electricity prices across all the states in the US.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 d-flex ftco-animate">
-          	<div class="blog-entry justify-content-end">
-              <a href="https://github.com/RishabRadesh/FridgeMate-Luxe.git" class="block-20 zoom-effect" style="background-image: url('images/proj_2.jpeg');">
-              </a>
-              <div class="text mt-3 float-right d-block">
-
-                <h3 class="heading"><a href="https://github.com/RishabRadesh/FridgeMate-Luxe.git">Smart Refrigerator: FridgeMate-Luxe</a></h3>
-                <p>Developed a concept of a Smart refrigerator involving Product Roadmap from Market Strategy to Product Launch Conceptualization.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 d-flex ftco-animate">
-          	<div class="blog-entry">
-              <a href="https://github.com/RishabRadesh/Tableau-Dashboard.git" class="block-20 zoom-effect" style="background-image: url('images/proj_3.png');">
-              </a>
-              <div class="text mt-3 float-right d-block">
-
-                <h3 class="heading"><a href="https://github.com/RishabRadesh/Tableau-Dashboard.git">Netflix Content Landscape: A Global and Genre Analysis</a></h3>
-                <p>Designed a Tableau dashboard to visualize Netflix's watching trends across the globe.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-	<br>
-		<!-- added justify-content-center to center align the last two projects -->
-		<div class="row d-flex justify-content-center">  
-			<div class="col-md-4 d-flex ftco-animate">
-				<div class="blog-entry justify-content-end">
-				<a href="https://github.com/RishabRadesh/Restaurant-App.git" class="block-20 zoom-effect" style="background-image: url('images/proj_4.jpeg');">
-				</a>
-				<div class="text mt-3 float-right d-block">
-  
-				  <h3 class="heading"><a href="https://github.com/RishabRadesh/Restaurant-App.git">Restaurant-App</a></h3>
-				  <p>Developed HiFi Figma prototype to make an interactive restaurant application.</p>
-				</div>
-			  </div>
-			</div>
-			<div class="col-md-4 d-flex ftco-animate">
-				<div class="blog-entry justify-content-end">
-				<a href="https://github.com/RishabRadesh/Health-Behaviour-Analysis.git" class="block-20 zoom-effect" style="background-image: url('images/proj_5.jpeg');">
-				</a>
-				<div class="text mt-3 float-right d-block">
-  
-				  <h3 class="heading"><a href="https://github.com/RishabRadesh/Health-Behaviour-Analysis.git">Health Behaviour Analysis</a></h3>
-				  <p>Developed interactive visualizations to understand key Health concerns using Python libraries.</p>
-				</div>
-			  </div>
-			</div>
-		 </div>
-	  </div>
-    </section>
-
-	<section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
-      <!-- <div class="container">
-		<div class="row d-md-flex align-items-center">
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="20">0</strong>
-                <span>Achievements</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="30">0</strong>
-                <span>Projects</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="10"></strong>
-                <span>Products Developed</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="5">0</strong>
-                <span>Years of Experience</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div> -->
-	
-	  <div class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.jpg)">
-			<!-- <div class="container"> -->
-				<div class="row justify-content-center">
-					<div class="col-md-7 ftco-animate text-center">
-						<h2>More projects on<span> LinkedIN  </span> </h2>
-						<div class="heading"> <h4> Translating customer pain points into data-backed product decisions </h4>
-						<br>
-						<p><a href="https://www.linkedin.com/in/rishabradesh/" class="btn btn-primary py-3 px-5">LinkedIN</a></p>
-						</div>
-					</div>
-				</div>
-			<!-- </div> -->
-		</div>
-	</section>
-
-
-
-    <section class="ftco-section contact-section ftco-no-pb" id="contact-section">
-      <div class="container">
-      	<div class="row justify-content-center mb-5 pb-3">
-          <div class="col-md-7 heading-section text-center ftco-animate">
-            <h1 class="big big-2">Contact</h1>
-            <h2 class="mb-4">Contact Me</h2>
-            <p>Let’s turn ideas into real-world impact — let's chat!</p>
-          </div>
-        </div>
-
-        <div class="row d-flex contact-info mb-5">
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-map-signs"></span>
-          		</div>
-          		<h3 class="mb-4">LinkedIN</h3>
-				  <p><a href="https://www.linkedin.com/in/rishabradesh/">Rishab Radesh</a></p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-phone2"></span>
-          		</div>
-          		<h3 class="mb-4">Contact Number</h3>
-	            <p><a href="tel://+18573086714">+ 1 (857) 308-6714</a></p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-paper-plane"></span>
-          		</div>
-          		<h3 class="mb-4">Email Address</h3>
-	            <p><a href="mailto:radesh.r@northeastern.edu">radesh.r@northeastern.edu</a></p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-globe"></span>
-          		</div>
-          		<h3 class="mb-4">Download Resume</h3>
-	            <p><a href="https://drive.google.com/file/d/1IJHbYOf2qoIkZWGvRcsYJhdW2Jry6oaN/view?usp=drive_link">Resume Link</a></p>
-	          </div>
-          </div>
-
-		  <!-- <div class="container">
-			<br>
-			<br>
-				<br>
-					<ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
-					  <li class="ftco-animate normal-txt">Find me on  </li>
-					  <li class="ftco-animate"><a href="https://www.youtube.com/@RishabhMishraOfficial"><span class="icon-youtube"></span></a></li>
-					  <li class="ftco-animate"><a href="https://www.linkedin.com/in/rishabhnmishra/"><span class="icon-linkedin"></span></a></li>  
-					  <li class="ftco-animate"><a href="https://twitter.com/rishabhnmishra"><span class="icon-twitter"></span></a></li>
-					  <li class="ftco-animate"><a href="https://twitter.com/rishabhnmishra"><span class="icon-facebook"></span></a></li>
-				      <li class="ftco-animate"><a href="https://www.instagram.com/rishabhnmishra/"><span class="icon-instagram"></span></a></li>
-					</ul>
-				<br>
-		   </div> -->
-   </div>
- </section>
-
-
- 
-	
-    <footer class="ftco-footer ftco-section">
-		<div class="container">
-		  <div class="row">
-			<div class="col-md-12 text-center">
-  
-			  <p>
-	Copyright &copy; Rishab Radesh  <script>document.write(new Date().getFullYear());</script> | All rights reserved  </a>
-		</p>
-			</div>
-		  </div>
-		</div>
-	  </footer>
-
-
-  <!-- loader -->
-  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
-
-
-  <script src="js/jquery.min.js"></script>
-  <script src="js/jquery-migrate-3.0.1.min.js"></script>
-  <script src="js/popper.min.js"></script>
-  <script src="js/bootstrap.min.js"></script>
-  <script src="js/jquery.easing.1.3.js"></script>
-  <script src="js/jquery.waypoints.min.js"></script>
-  <script src="js/jquery.stellar.min.js"></script>
-  <script src="js/owl.carousel.min.js"></script>
-  <script src="js/jquery.magnific-popup.min.js"></script>
-  <script src="js/aos.js"></script>
-  <script src="js/jquery.animateNumber.min.js"></script>
-  <script src="js/scrollax.min.js"></script>
-  
-  <script src="js/main.js"></script>
-    
-  </body>
+go("hello");
+}
+</script>
+</body>
 </html>
